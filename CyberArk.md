@@ -13,3 +13,6 @@
 ## Privileged Session Manager
 the bastion
 - 内置了AutoIt runtime
+
+
+# Pricing Opacity
