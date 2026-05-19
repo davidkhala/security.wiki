@@ -10,7 +10,7 @@
 
 ## Terminal Plugin Controller (TPC)
 
-## Privileged Session Manager
+## Privileged Session Manager (PSM)
 the bastion
 - 内置了AutoIt runtime
 
