@@ -5,7 +5,8 @@
   - 将executable部署在CPM制定的插件bin目录里，由CPM来调用执行(e.g. 改密逻辑)
 - Solution for web portal without API：在PSM上部署Custom Connection Components
   - 用Autolt script写一段自动化点击代填代码，部署在PSM上
-
+- 它的核心架构是 2000s 的“规则引擎 + 配置驱动”模型，XML 是它的基础语言 (Platform XML)。
+  - 一个Platform就是一种系统的 Password Rotation Template
 # PVWA
 CyberArk 的 Web 界面
 
