@@ -9,9 +9,14 @@
 ## Central Policy Manager (CPM)
 
 ## Terminal Plugin Controller (TPC)
-
+The terminal agent framework
+- based on State Machine
+- 声明式: `Prompts.ini`, `Process.ini`
+- 依赖terminal session
+  - 遇到需要reboot的改密：`ExpectDisconnect` + 设置`PostChangeDelay`（如300秒）+ `Verify`
 ## Privileged Session Manager (PSM)
 the bastion
+- 本质上是一个被高度锁定的 Windows Server
 - 内置了AutoIt runtime
 
 
