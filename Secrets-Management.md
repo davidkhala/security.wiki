@@ -1,4 +1,7 @@
 
+Cloud-native principals
+- 尽量消灭static credential
+
 
 Vendor
 - HashiCorp Vault
