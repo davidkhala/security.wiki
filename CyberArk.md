@@ -15,6 +15,7 @@ CyberArk 的 Web 界面
 The terminal agent framework
 - based on State Machine
 - 是一个`TPC.exe` 位于CPM服务器的bin目录下
+  - 像Custom Plugins，只不过TPC.exe 是官方标准binary
 - 声明式: `Prompts.ini`, `Process.ini`
 - 依赖terminal session
   - 遇到需要reboot的改密：`ExpectDisconnect` + 设置`PostChangeDelay`（如300秒）+ `Verify`
