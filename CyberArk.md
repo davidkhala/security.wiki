@@ -22,7 +22,7 @@ The terminal agent framework
   - 遇到需要reboot的改密：`ExpectDisconnect` + 设置`PostChangeDelay`（如300秒）+ `Verify`
 
 ### How to Configure
-Step 1：上传剧本文件到 CyberArk 密码库
+Step 1：上传State‑machine scripts到 CyberArk 密码库
 1. 登录 CyberArk PVWA 网页端。
 2. 进入 Administration（管理）-> Platform Management（平台管理）。
 3. 随便找一个现有的基于 TPC 的平台（比如 Cisco via SSH），点击 Duplicate（克隆），起个新名字叫 My-GeekFirewall-Platform。
