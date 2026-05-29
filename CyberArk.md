@@ -10,6 +10,10 @@
 # PVWA
 CyberArk 的 Web 界面
 
+Bulk Rotation 的触发方式 在PVWA UI 
+1. 在 Accounts 页面，勾选多个账号
+2. 点击 Change，CPM 会把这些账号加入队列并发执行。
+
 ## Central Policy Manager (CPM)
 
 ## Terminal Plugin Controller (TPC)
